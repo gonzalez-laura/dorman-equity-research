@@ -1,4 +1,4 @@
-# Dorman Products (NASDAQ: DORM): Equity Research Report
+# Dorman Products (NASDAQ: DORM): Initiation of Coverage
 
 > **Hold, 12-month price target $127 (−7% vs $136.01).** Dorman is the strongest franchise among listed US aftermarket parts suppliers, but the share price already reflects it, and FY2026 earnings are flattered by a one-off tariff refund.
 
@@ -12,9 +12,9 @@
 
 ## 📄 Read the report
 
-**[Open the full 6-page report (PDF)](report/Dorman-Products-DORM-Equity-Research-Dec-2026.pdf)**
+**[Open the full 6-page report (PDF)](report/Dorman-Products-DORM-Initiation-Dec-2026.pdf)**
 
-[![First page of the report](images/report-page-1.jpg)](report/Dorman-Products-DORM-Equity-Research-Dec-2026.pdf)
+[![First page of the report](images/report-page-1.jpg)](report/Dorman-Products-DORM-Initiation-Dec-2026.pdf)
 
 ## Investment thesis
 
@@ -59,7 +59,7 @@ WACC of 8.2% (CAPM with a Blume-adjusted 2-year weekly beta of 0.87), mid-year c
 
 | File | What it is |
 |---|---|
-| [`report/Dorman-Products-DORM-Equity-Research-Dec-2026.pdf`](report/Dorman-Products-DORM-Equity-Research-Dec-2026.pdf) | Full equity research report |
+| [`report/Dorman-Products-DORM-Initiation-Dec-2026.pdf`](report/Dorman-Products-DORM-Initiation-Dec-2026.pdf) | Full equity research report |
 | [`model/Dorman-Products-DORM-Model-Dec-2026.xlsx`](model/Dorman-Products-DORM-Model-Dec-2026.xlsx) | Excel model |
 
 ## Sources
